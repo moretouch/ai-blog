@@ -255,7 +255,7 @@
   function loadSearch() {
     if (searchData) return Promise.resolve(searchData);
     if (!searchLoading) {
-      searchLoading = fetch('/search.json')
+      searchLoading = fetch((window.__SITE_ROOT__ || '/') + 'search.json')
         .then(function (r) { return r.json(); })
         .then(function (d) { searchData = d.posts || []; return searchData; })
         .catch(function () { searchData = []; return searchData; });

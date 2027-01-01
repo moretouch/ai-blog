@@ -7,8 +7,9 @@
   if (is_tag()) pageTitle = '标签：' + page.tag + ' · ' + config.title;
   var rawDesc = page.description || (page.excerpt ? plain_text(page.excerpt) : '') || (isPost ? plain_text(page.content).slice(0, 150) : '') || config.description;
   var pageDesc = String(rawDesc).replace(/\s+/g, ' ').trim().slice(0, 200);
-  var canonical = page.permalink || (config.url + config.root);
-  if (is_home()) canonical = config.url + config.root;
+  var homeUrl = full_url_for('/');
+  var canonical = page.permalink || homeUrl;
+  if (is_home()) canonical = homeUrl;
   var ogImage = page.cover ? config.url + page.cover : config.url + '/images/covers/chip.webp';
   var keywords = (page.tags && page.tags.length) ? page.tags.map(function(t){ return t.name; }).join(',') : config.keywords;
   var jsonLd;
@@ -36,7 +37,7 @@
       name: config.title,
       alternateName: config.subtitle,
       description: config.description,
-      url: config.url + config.root,
+      url: homeUrl,
       inLanguage: config.language,
       author: { '@type': 'Person', name: config.author }
     };
