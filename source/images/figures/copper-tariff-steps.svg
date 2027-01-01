@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 410" role="img" aria-label="精炼铜关税阶梯"><rect width="800" height="410" rx="18" fill="#f7f2e7"/><style>text{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;fill:#17263b}.mut{fill:#5c6a7a}.small{font-size:15px}.lab{font-size:17px;font-weight:600}.big{font-size:40px;font-weight:700}</style>
+<text x="48" y="54" class="lab">精炼铜关税阶梯</text>
+<text x="48" y="82" class="small mut">第 232 条 · 精炼铜及铜合金 · 矿石、精矿与废铜排除在外</text>
+<path d="M90 300 H360 V205 H620 V110 H730" fill="none" stroke="#b87333" stroke-width="6" stroke-linejoin="round"/>
+<line x1="70" y1="300" x2="740" y2="300" stroke="#ddd3bd" stroke-width="2"/>
+<circle cx="360" cy="205" r="9" fill="#b87333"/><circle cx="620" cy="110" r="9" fill="#c8452c"/>
+<text x="225" y="255" text-anchor="middle" class="big">15%</text>
+<text x="225" y="335" text-anchor="middle" class="lab">2027-01-01 起</text>
+<text x="560" y="160" text-anchor="middle" class="big">30%</text>
+<text x="560" y="335" text-anchor="middle" class="lab">2028-01-01 起</text>
+<text x="400" y="378" text-anchor="middle" class="small mut">阶梯制造跨期套利：把 2028 年的进口提前到 2027 年完成</text></svg>

@@ -1,0 +1,112 @@
+<%
+  var tocHtml = theme.features.toc ? toc(page.content, { list_number: false, max_depth: 3, class: 'toc' }) : '';
+  var hasToc = tocHtml && tocHtml.replace(/<[^>]+>/g, '').trim().length > 0;
+  var series = series_posts(page);
+  var related = related_posts(page, 3);
+%>
+<article class="article" itemscope itemtype="https://schema.org/BlogPosting">
+  <header class="article-head">
+    <nav class="breadcrumb" aria-label="面包屑">
+      <a href="/">首页</a>
+      <% if (page.categories && page.categories.length) { %>
+      <span aria-hidden="true">/</span>
+      <a href="<%- url_for(page.categories.data[0].path) %>"><%= page.categories.data[0].name %></a>
+      <% } %>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">正文</span>
+    </nav>
+    <% if (page.kicker) { %><p class="article-kicker"><span class="kicker"><%= page.kicker %></span><% if (page.series) { %><span class="series-name"><%= page.series %></span><% } %></p><% } %>
+    <h1 class="article-title" itemprop="headline"><%= page.title %></h1>
+    <% if (page.description) { %><p class="article-lede" itemprop="description"><%= page.description %></p><% } %>
+    <div class="article-meta">
+      <span class="meta-author"><%= config.author %></span>
+      <time datetime="<%= page.date.toISOString() %>" itemprop="datePublished"><%= page.date.format('YYYY 年 M 月 D 日 HH:mm') %></time>
+      <% if (page.updated && page.updated.valueOf() !== page.date.valueOf()) { %>
+      <span class="meta-updated">更新于 <time datetime="<%= page.updated.toISOString() %>" itemprop="dateModified"><%= page.updated.format('YYYY-MM-DD') %></time></span>
+      <% } %>
+      <span>约 <%= word_count(page.content) %> 字</span>
+      <span>阅读 <%= reading_time(page.content) %> 分钟</span>
+      <% if (theme.features.copy_link) { %>
+      <button class="copy-link" id="copy-link" type="button">复制链接</button>
+      <% } %>
+    </div>
+  </header>
+
+  <% if (page.cover) { %>
+  <figure class="article-cover reveal">
+    <img src="<%= page.cover %>" srcset="<%= cover_small(page.cover) %> 800w, <%= page.cover %> 1600w"
+         sizes="(max-width: 900px) 100vw, 880px" alt="<%= page.cover_alt || page.title %>"
+         width="1600" height="900" fetchpriority="high" decoding="async" itemprop="image">
+    <% if (page.cover_caption) { %><figcaption><%= page.cover_caption %></figcaption><% } %>
+  </figure>
+  <% } %>
+
+  <div class="article-layout<%= hasToc ? ' has-toc' : '' %>">
+    <div class="article-body" itemprop="articleBody">
+      <% if (hasToc) { %>
+      <details class="toc-mobile">
+        <summary>本文目录</summary>
+        <%- tocHtml %>
+      </details>
+      <% } %>
+      <%- page.content %>
+    </div>
+    <% if (hasToc) { %>
+    <aside class="article-aside" aria-label="本文目录">
+      <div class="toc-box">
+        <p class="toc-title">目录</p>
+        <%- tocHtml %>
+        <p class="toc-foot"><a href="#main" class="toc-top">回到文首 ↑</a></p>
+      </div>
+    </aside>
+    <% } %>
+  </div>
+
+  <footer class="article-foot">
+    <% if (page.tags && page.tags.length) { %>
+    <p class="article-tags" aria-label="标签">
+      <% page.tags.forEach(function(t){ %><a href="<%- url_for(t.path) %>">#<%= t.name %></a><% }); %>
+    </p>
+    <% } %>
+
+    <% if (series.length > 1) { %>
+    <nav class="series-nav" aria-label="系列导航">
+      <p class="series-title"><%= page.series %> · 按时间读</p>
+      <ol class="series-list">
+        <% series.forEach(function(p, i){ %>
+        <li<% if (p._id === page._id) { %> class="is-current" aria-current="page"<% } %>>
+          <span class="series-time"><%= p.date.format('HH:mm') %></span>
+          <% if (p._id === page._id) { %><span><%= p.title %></span><% } else { %><a href="<%- url_for(p.path) %>"><%= p.title %></a><% } %>
+        </li>
+        <% }); %>
+      </ol>
+    </nav>
+    <% } %>
+
+    <nav class="post-nav" aria-label="上一篇与下一篇">
+      <% if (page.prev) { %>
+      <a class="post-nav-item post-nav-prev" href="<%- url_for(page.prev.path) %>" rel="prev">
+        <span class="post-nav-label">← 较新一篇</span>
+        <span class="post-nav-title"><%= page.prev.title %></span>
+      </a>
+      <% } else { %><span class="post-nav-item is-empty"></span><% } %>
+      <% if (page.next) { %>
+      <a class="post-nav-item post-nav-next" href="<%- url_for(page.next.path) %>" rel="next">
+        <span class="post-nav-label">较早一篇 →</span>
+        <span class="post-nav-title"><%= page.next.title %></span>
+      </a>
+      <% } else { %><span class="post-nav-item is-empty"></span><% } %>
+    </nav>
+
+    <% if (related.length) { %>
+    <section class="related" aria-label="相关阅读">
+      <h2 class="section-title"><span>相关阅读</span></h2>
+      <div class="related-grid">
+        <% related.forEach(function(post){ %>
+        <%- partial('_partial/post-card', { post: post, variant: 'row' }) %>
+        <% }); %>
+      </div>
+    </section>
+    <% } %>
+  </footer>
+</article>

@@ -1,0 +1,17 @@
+<section class="not-found">
+  <p class="not-found-code" aria-hidden="true">404</p>
+  <h1 class="list-title">页面走丢了</h1>
+  <p class="list-sub">你要找的页面不存在，或已经搬家。可以回首页，或从归档里找。</p>
+  <p class="not-found-actions">
+    <a class="btn-primary" href="/">回首页</a>
+    <a class="btn-ghost" href="/archives/">看归档</a>
+  </p>
+  <% var recent = site.posts.sort('-date').limit(3); %>
+  <% if (recent.length) { %>
+  <div class="related-grid not-found-recent">
+    <% recent.forEach(function(post){ %>
+    <%- partial('_partial/post-card', { post: post, variant: 'row' }) %>
+    <% }); %>
+  </div>
+  <% } %>
+</section>

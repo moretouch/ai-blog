@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 410" role="img" aria-label="乘法器利用率对比"><rect width="800" height="410" rx="18" fill="#f7f2e7"/><style>text{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;fill:#17263b}.mut{fill:#5c6a7a}.small{font-size:15px}.lab{font-size:17px;font-weight:600}.big{font-size:40px;font-weight:700}</style>
+<text x="48" y="54" class="lab">乘法器利用率</text>
+<text x="48" y="82" class="small mut">同一块注意力头加速器 · 首版已流片，重设计版仅仿真</text>
+<line x1="48" y1="300" x2="752" y2="300" stroke="#ddd3bd" stroke-width="2"/>
+<rect x="150" y="246" width="150" height="54" rx="8" fill="#5c6a7a"/>
+<rect x="470" y="113" width="150" height="187" rx="8" fill="#1f6f6b"/>
+<text x="225" y="230" text-anchor="middle" class="big">28.3%</text>
+<text x="545" y="97" text-anchor="middle" class="big" fill="#1f6f6b">98.5%</text>
+<text x="225" y="332" text-anchor="middle" class="lab">首版 · 已流片实测</text>
+<text x="545" y="332" text-anchor="middle" class="lab">重设计 · 仿真验证</text>
+<text x="400" y="378" text-anchor="middle" class="small mut">面积不变的前提下同频快 13.91 倍 —— 优化空间主要在调度，不在工艺</text></svg>

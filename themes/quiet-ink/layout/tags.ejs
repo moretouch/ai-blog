@@ -1,0 +1,12 @@
+<section class="list-page">
+  <header class="list-head">
+    <p class="hero-eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><%= config.title %></p>
+    <h1 class="list-title">标签</h1>
+    <p class="list-sub">共 <%= site.tags.length %> 个标签。点开任意一个，查看相关文章。</p>
+  </header>
+  <p class="tag-cloud tag-cloud--large">
+    <% site.tags.sort('name').forEach(function(t){ %>
+    <a href="<%- url_for(t.path) %>">#<%= t.name %><span><%= t.posts.length %></span></a>
+    <% }); %>
+  </p>
+</section>

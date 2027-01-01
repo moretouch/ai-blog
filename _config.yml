@@ -1,0 +1,138 @@
+# ============================================================
+# 前沿手记 · Hexo 站点配置（编译前源码）
+# 上线前必改一处：url 改成你的正式域名。
+# canonical、Open Graph、sitemap、RSS 里的绝对链接都由它生成，
+# 写错域名会直接伤害 SEO。
+# ============================================================
+
+# Site
+title: 前沿手记
+subtitle: AI 前沿与世界观察
+description: Owen 的观察笔记：模型与能力、Agent 与开发工具、研究与新架构、算力与芯片、公司与资本、政策监管与中国 AI。区分已确认事实、媒体报道、公司自报与未证实声称，给机制、带基准的数字和可验证的判断。
+keywords: AI,人工智能,大模型,Agent,芯片,算力,科技观察
+author: Owen
+language: zh-CN
+timezone: Asia/Shanghai
+
+# URL —— TODO: 换成正式域名（不要带末尾路径）
+url: https://example.com
+root: /
+# 永久链接：英文 slug 对搜索引擎与分享都更友好；日期已在文件名与页面中呈现
+permalink: posts/:title/
+permalink_defaults:
+pretty_urls:
+  trailing_index: false
+  trailing_html: false
+
+# Directory
+source_dir: source
+public_dir: public
+tag_dir: tags
+archive_dir: archives
+category_dir: categories
+code_dir: downloads/code
+i18n_dir: :lang
+skip_render:
+
+# Writing
+new_post_name: :year-:month-:day-:title.md
+default_layout: post
+titlecase: false
+external_link:
+  enable: true
+  field: site
+  exclude: ''
+filename_case: 0
+render_drafts: false
+post_asset_folder: false
+relative_link: false
+future: true
+syntax_highlighter: highlight.js
+highlight:
+  line_number: false
+  auto_detect: false
+  tab_replace: ''
+  wrap: true
+  hljs: false
+prismjs:
+  preprocess: true
+  line_number: false
+  tab_replace: ''
+
+# Markdown（hexo-renderer-marked）
+marked:
+  gfm: true
+  pedantic: false
+  breaks: false
+  smartLists: true
+  smartypants: false
+  modifyAnchors: 0
+  autolink: true
+  mangle: true
+  sanitizeUrl: false
+  dompurify: false
+  headerIds: true
+  anchorAlias: false
+  lazyload: true
+  prependRoot: true
+  postAsset: false
+  externalLink:
+    enable: true
+    exclude: []
+    nofollow: false
+  descriptionLists: true
+
+# Home page
+index_generator:
+  path: ''
+  per_page: 10
+  order_by: -date
+
+# Category & Tag
+default_category: 未分类
+category_map:
+tag_map:
+
+# Date / Time format
+date_format: YYYY-MM-DD
+time_format: HH:mm
+updated_option: 'date'
+
+# Pagination
+per_page: 10
+pagination_dir: page
+
+# Include / Exclude
+include:
+exclude:
+ignore:
+
+# Extensions
+theme: quiet-ink
+
+# RSS（hexo-generator-feed）：全文输出，方便阅读器订阅
+feed:
+  enable: true
+  type: atom
+  path: atom.xml
+  limit: 20
+  hub:
+  content: true
+  content_limit: 20000
+  content_limit_delim: ' '
+  order_by: -date
+  icon: /favicon.svg
+  autodiscovery: true
+  template:
+
+# Sitemap（hexo-generator-sitemap）
+sitemap:
+  path: sitemap.xml
+  template: ./sitemap_template.xml
+  rel: false
+  tags: true
+  categories: true
+
+# Deployment（按你的托管方式二选一，见 README）
+deploy:
+  type: ''

@@ -1,0 +1,83 @@
+<%
+  var posts = page.posts.toArray();
+  var featured = null;
+  posts.forEach(function(p){ if (!featured && p.featured) featured = p; });
+  if (!featured && posts.length) featured = posts[0];
+  var rest = posts.filter(function(p){ return !featured || p._id !== featured._id; });
+  var latest = site.posts.sort('-date').first();
+%>
+<section class="hero">
+  <div class="hero-inner">
+    <p class="hero-eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><%= theme.hero.eyebrow %></p>
+    <h1 class="hero-headline"><%- theme.hero.headline %></h1>
+    <p class="hero-sub"><%= theme.hero.subline %></p>
+    <p class="hero-stats">
+      <span><strong><%= site.posts.length %></strong> 篇文章</span>
+      <span class="meta-dot" aria-hidden="true">·</span>
+      <span><strong><%= site.categories.length %></strong> 个分类</span>
+      <span class="meta-dot" aria-hidden="true">·</span>
+      <span><strong><%= site.tags.length %></strong> 个标签</span>
+      <% if (latest) { %>
+      <span class="meta-dot" aria-hidden="true">·</span>
+      <span>最近更新 <time datetime="<%= latest.date.toISOString() %>"><%= latest.date.format('YYYY-MM-DD') %></time></span>
+      <% } %>
+    </p>
+  </div>
+</section>
+
+<div class="home-layout">
+  <div class="home-main">
+    <% if (featured) { %>
+    <section class="featured" aria-label="推荐阅读">
+      <h2 class="section-title"><span>推荐阅读</span></h2>
+      <%- partial('_partial/post-card', { post: featured, variant: 'featured' }) %>
+    </section>
+    <% } %>
+
+    <section class="post-list" aria-label="最新文章">
+      <h2 class="section-title"><span>最新文章</span><a class="section-more" href="/archives/">全部归档 →</a></h2>
+      <% rest.forEach(function(post){ %>
+      <%- partial('_partial/post-card', { post: post, variant: 'card' }) %>
+      <% }); %>
+      <% if (!rest.length) { %><p class="empty-note">暂无更多文章。</p><% } %>
+    </section>
+
+    <%- partial('_partial/pagination') %>
+  </div>
+
+  <aside class="home-side" aria-label="侧栏">
+    <section class="side-card author-card reveal">
+      <span class="brand-mark author-mark" aria-hidden="true">前</span>
+      <h2 class="side-title"><%= theme.author.name %></h2>
+      <p class="author-bio"><%= theme.author.bio %></p>
+      <p class="author-links"><a href="/about/">关于本站</a><a href="/atom.xml">RSS 订阅</a></p>
+    </section>
+
+    <section class="side-card reveal">
+      <h2 class="side-title">分类</h2>
+      <ul class="side-list">
+        <% site.categories.sort('name').forEach(function(c){ %>
+        <li><a href="<%- url_for(c.path) %>"><%= c.name %></a><span class="side-count"><%= c.posts.length %></span></li>
+        <% }); %>
+      </ul>
+    </section>
+
+    <section class="side-card reveal">
+      <h2 class="side-title">标签</h2>
+      <p class="tag-cloud">
+        <% site.tags.sort('name').forEach(function(t){ %>
+        <a href="<%- url_for(t.path) %>">#<%= t.name %><span><%= t.posts.length %></span></a>
+        <% }); %>
+      </p>
+    </section>
+
+    <section class="side-card side-note reveal">
+      <h2 class="side-title">阅读提示</h2>
+      <ul class="note-list">
+        <li><kbd>⌘K</kbd> / <kbd>/</kbd> 快速搜索</li>
+        <li>右上角可切换字号与深色模式</li>
+        <li>长文读到一半，回来会提示续读</li>
+      </ul>
+    </section>
+  </aside>
+</div>

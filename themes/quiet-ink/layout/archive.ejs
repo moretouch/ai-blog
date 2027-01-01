@@ -1,0 +1,43 @@
+<%
+  var heading = '归档';
+  var sub = '全部文章，按时间倒序。';
+  if (is_category()) { heading = '分类 · ' + page.category; sub = '「' + page.category + '」分类下的全部文章。'; }
+  if (is_tag()) { heading = '标签 · #' + page.tag; sub = '带「' + page.tag + '」标签的全部文章。'; }
+  if (page.year) { heading = page.year + ' 年' + (page.month ? ' ' + page.month + ' 月' : '') + '归档'; }
+  var lastYear = null;
+%>
+<section class="list-page">
+  <header class="list-head">
+    <p class="hero-eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><%= config.title %></p>
+    <h1 class="list-title"><%= heading %></h1>
+    <p class="list-sub"><%= sub %>共 <%= page.posts.length %> 篇。</p>
+  </header>
+
+  <div class="archive-list">
+    <% page.posts.forEach(function(post){ var y = post.date.format('YYYY'); %>
+    <% if (y !== lastYear) { lastYear = y; %>
+    <h2 class="archive-year"><%= y %></h2>
+    <% } %>
+    <article class="archive-item reveal">
+      <time datetime="<%= post.date.toISOString() %>"><%= post.date.format('MM-DD HH:mm') %></time>
+      <div class="archive-main">
+        <h3><a href="<%- url_for(post.path) %>"><%= post.title %></a></h3>
+        <p><%= post.description || plain_text(post.content).slice(0, 90) %></p>
+        <p class="archive-meta">
+          <% if (post.kicker) { %><span class="kicker"><%= post.kicker %></span><% } %>
+          <% if (post.categories && post.categories.length) { %><span><%= post.categories.data[0].name %></span><% } %>
+          <span><%= reading_time(post.content) %> 分钟</span>
+        </p>
+      </div>
+      <% if (post.cover) { %>
+      <a class="archive-cover" href="<%- url_for(post.path) %>" tabindex="-1" aria-hidden="true">
+        <img src="<%= cover_small(post.cover) %>" alt="" width="800" height="450" loading="lazy" decoding="async">
+      </a>
+      <% } %>
+    </article>
+    <% }); %>
+    <% if (!page.posts.length) { %><p class="empty-note">这里还没有文章。</p><% } %>
+  </div>
+
+  <%- partial('_partial/pagination') %>
+</section>

@@ -1,0 +1,19 @@
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">前</span>
+      <div>
+        <p class="footer-name"><%= config.title %> · <%= config.subtitle %></p>
+        <p class="footer-note"><%= theme.footer.note %></p>
+      </div>
+    </div>
+    <nav class="footer-nav" aria-label="页脚导航">
+      <% Object.keys(theme.menu).forEach(function(name){ %>
+      <a href="<%= theme.menu[name] %>"><%= name %></a>
+      <% }); %>
+      <a href="<%= theme.footer.rss %>">RSS</a>
+      <a href="/sitemap.xml">站点地图</a>
+    </nav>
+    <p class="footer-copy">© <%= new Date().getFullYear() %> <%= config.author %> · 文章采用原创署名，转载请注明出处与原文链接。</p>
+  </div>
+</footer>

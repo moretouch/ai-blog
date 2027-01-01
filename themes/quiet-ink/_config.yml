@@ -1,0 +1,44 @@
+# quiet-ink 主题配置
+# 设计取向：纸面底色 + 墨色文字 + 一点朱红。页面为阅读让路，
+# 动效只出现在跳转与反馈的瞬间，不喧宾夺主。
+
+menu:
+  首页: /
+  归档: /archives/
+  分类: /categories/
+  标签: /tags/
+  关于: /about/
+
+author:
+  name: Owen
+  bio: 观察整个 AI 前沿：模型、Agent、芯片与算力、公司与资本、政策与中国 AI。分清事实与声称，判断可证伪。
+  avatar: /favicon.svg
+
+# 首页题字区
+hero:
+  eyebrow: AI 前沿与世界观察
+  headline: 把噪声拆开，<br>只留下能验证的判断。
+  subline: 每天三篇专题、一份速报。来源链接在关键事实处，反方解释与验证信号一篇不落。
+
+# 功能开关
+features:
+  pjax: true            # 页面跳转：顶部加载条 + 淡入上移动画（无 JS 时自动退回普通跳转）
+  dark_mode: true       # 深色模式：跟随系统，可手动切换并记住
+  search: true          # 本地搜索（Ctrl/⌘+K 或 /），索引在编译时生成
+  toc: true             # 文章目录（宽屏右侧粘性，窄屏折叠）
+  reading_progress: true
+  font_size: true       # 阅读字号三档
+  resume_reading: true  # 长文读到一半离开，回来提示续读位置
+  lightbox: true        # 点击图片放大
+  copy_link: true
+
+# 页脚
+footer:
+  note: 本站由 Hexo 生成，主题 quiet-ink 自研。无第三方脚本、无外部字体。
+  rss: /atom.xml
+
+# 评论默认关闭。需要时接入 giscus / Waline 等，把开关打开并填配置，
+# 再在 layout/_partial/comments.ejs 里取消注释对应片段。
+comments:
+  enable: false
+  provider: giscus
