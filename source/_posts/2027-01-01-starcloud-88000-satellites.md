@@ -2,7 +2,6 @@
 title: "Starcloud 拿到了 88,000 颗卫星的许可证，第一颗要等到 2033 年"
 date: 2027-01-01 08:00:00
 updated: 2027-01-01 11:24:00
-kicker: "专题二 · 兴趣领域"
 series: "2027 年 1 月 1 日热点分析"
 description: "FCC 批准 Starcloud 部署最多 88,000 颗轨道数据中心卫星。第一颗的期限是 2033 年底。批文写了什么，没写什么，我整理了一下。"
 cover: /images/covers/satellites.webp

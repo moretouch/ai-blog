@@ -2,7 +2,7 @@
 title: {{ title }}
 date: {{ date }}
 updated: {{ date }}
-# 栏目标签，如「专题一 · 兴趣领域」「速报 · 八则」；没有可删
+# 栏目标签（可选）；一般不写
 kicker: ""
 # 同系列文章填同一 series 名，文末会自动生成系列导航
 series: ""

@@ -2,12 +2,11 @@
 title: "1 月 1 日速报：Grok 5 小范围测试、零留存裂口与 5% 上方的美债"
 date: 2027-01-01 10:00:00
 updated: 2027-01-01 11:24:00
-kicker: "速报 · 八则"
 series: "2027 年 1 月 1 日热点分析"
 description: "Grok 5 小范围测试、Anthropic 零留存变化、Xcel 供电协议、希腊社交媒体禁令、中国 PMI、美债收益率等八则动态。"
 cover: /images/covers/briefing.webp
 cover_alt: "晨间书桌上的笔记本与茶，旁边的八个小图标对应八则新闻"
-cover_caption: "封面插图：八则速报，八个小图标——模型、隐私、电力、方法、监管、宏观、利率、量子。"
+cover_caption: "封面插图：八则动态，八个小图标——模型、隐私、电力、方法、监管、宏观、利率、量子。"
 categories:
   - 速报
 tags:
@@ -17,7 +16,7 @@ tags:
 ---
 今天剩下的动态还有八则，一半和 AI 有关，一半是政策和宏观。逐条记一下，来源链接在文中。
 
-<figure class="article-figure"><img src="/images/figures/briefing-index.svg" alt="今日速报八则动态的索引图：模型、隐私、电力、方法、监管、宏观、利率与量子" loading="lazy" decoding="async"><figcaption>八则速报：一半和 AI 有关，一半是政策与宏观。</figcaption></figure>
+<figure class="article-figure"><img src="/images/figures/briefing-index.svg" alt="今日八则动态的索引图：模型、隐私、电力、方法、监管、宏观、利率与量子" loading="lazy" decoding="async"><figcaption>今天的八则动态：一半和 AI 有关，一半是政策与宏观。</figcaption></figure>
 
 ## Grok 5 只开小范围测试
 

@@ -11,14 +11,14 @@ menu:
 
 author:
   name: Owen
-  bio: 观察整个 AI 前沿：模型、Agent、芯片与算力、公司与资本、政策与中国 AI。分清事实与声称，判断可证伪。
+  bio: 关注 AI 前沿的模型、Agent、芯片与算力，也关注公司、资本和政策。写作时尽量分清事实和声称。
   avatar: /favicon.svg
 
 # 首页题字区
 hero:
   eyebrow: AI 前沿与世界观察
-  headline: 把噪声拆开，<br>只留下能验证的判断。
-  subline: 每天三篇专题、一份速报。来源链接在关键事实处，反方解释与验证信号一篇不落。
+  headline: 记录 AI 前沿的变化，<br>也记录世界的变化。
+  subline: 每篇文章先把事件说清楚，再谈看法；关键事实和数字都给出可以核查的来源。
 
 # 功能开关
 features:
