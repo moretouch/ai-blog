@@ -14,9 +14,9 @@ author: Owen
 language: zh-CN
 timezone: Asia/Shanghai
 
-# URL —— TODO: 换成正式域名（不要带末尾路径）
-url: https://example.com
-root: /
+# URL —— 正式域名（GitHub Pages 项目站点）
+url: https://moretouch.github.io/ai-blog
+root: /ai-blog/
 # 永久链接：英文 slug 对搜索引擎与分享都更友好；日期已在文件名与页面中呈现
 permalink: posts/:title/
 permalink_defaults:

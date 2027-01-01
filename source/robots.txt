@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-# 上线后把 example.com 换成正式域名（与 _config.yml 的 url 一致）
-Sitemap: https://example.com/sitemap.xml
+# Sitemap 域名与 _config.yml 的 url 一致
+Sitemap: https://moretouch.github.io/ai-blog/sitemap.xml
