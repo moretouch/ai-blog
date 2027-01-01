@@ -1,0 +1,49 @@
+name: Sync from Gitea
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  repository_dispatch:
+    types: [gitea-push]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-from-gitea
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Merge gitea main and push to GitHub
+        env:
+          GITEA_SYNC_TOKEN: ${{ secrets.GITEA_SYNC_TOKEN }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+        run: |
+          git config user.name "gitea-sync-bot"
+          git config user.email "gitea-sync-bot@users.noreply.github.com"
+          git remote add gitea "https://owen7:${GITEA_SYNC_TOKEN}@gitea.com/owen7/owen-hexo-blog.git"
+          git fetch --no-tags gitea main
+          if git merge-base --is-ancestor FETCH_HEAD HEAD; then
+            echo "GitHub is already up to date with Gitea."
+            exit 0
+          fi
+          if git merge-base --is-ancestor HEAD FETCH_HEAD; then
+            git merge --ff-only FETCH_HEAD
+          else
+            if ! git merge --no-edit FETCH_HEAD; then
+              git merge --abort
+              echo "Merge conflict: manual resolution required."
+              exit 1
+            fi
+          fi
+          git push "https://x-access-token:${GH_PAT}@github.com/moretouch/ai-blog.git" HEAD:refs/heads/main
