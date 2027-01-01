@@ -15,7 +15,7 @@ tags:
   - AI 政策
   - 宏观
 ---
-今天还有八则动态，简单记一下。来源链接在文中。
+今天剩下的动态还有八则，一半和 AI 有关，一半是政策和宏观。逐条记一下，来源链接在文中。
 
 <figure class="article-figure"><img src="/images/figures/briefing-index.svg" alt="今日速报八则动态的索引图：模型、隐私、电力、方法、监管、宏观、利率与量子" loading="lazy" decoding="async"><figcaption>八则速报：一半和 AI 有关，一半是政策与宏观。</figcaption></figure>
 
