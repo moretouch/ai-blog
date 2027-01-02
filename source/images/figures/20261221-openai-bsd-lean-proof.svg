@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Lean 证明的规模与检查">
+<rect width="960" height="540" fill="#f3eee2"/>
+<style>text{font-family:'Noto Sans CJK SC','PingFang SC',sans-serif;fill:#1c3454} .t{font-size:30px;font-weight:700} .l{font-size:21px} .s{font-size:17px;fill:#5a6a7d} .v{font-size:26px;font-weight:700}</style>
+<text class="t" x="56" y="64">Lean 证明的规模与检查</text><text class="l" x="56" y="144">弱 BSD 依赖模块</text><rect x="300" y="120" width="416" height="34" rx="4" fill="#1c3454"/><text class="v" x="728" y="146">14,694</text><text class="l" x="56" y="220">六个挑战合计模块</text><rect x="300" y="196" width="560" height="34" rx="4" fill="#1c3454"/><text class="v" x="872" y="222">19,775</text><text class="l" x="56" y="296">独立检查通过</text><rect x="300" y="272" width="8" height="34" rx="4" fill="#b23428"/><text class="v" x="320" y="298">48</text><text class="s" x="56" y="374">48 项检查由 MIT 的 Sutherland 完成，每项只允许三个标准公理。</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="决策模型：延迟与分数">
+<rect width="960" height="540" fill="#f3eee2"/>
+<style>text{font-family:'Noto Sans CJK SC','PingFang SC',sans-serif;fill:#1c3454} .t{font-size:30px;font-weight:700} .l{font-size:21px} .s{font-size:17px;fill:#5a6a7d} .v{font-size:26px;font-weight:700}</style>
+<text class="t" x="56" y="64">决策模型：延迟与分数</text><text class="l" x="56" y="144">Gemini Decision 2 延迟上限</text><rect x="300" y="120" width="560" height="34" rx="4" fill="#1c3454"/><text class="v" x="872" y="146">170 毫秒</text><text class="l" x="56" y="220">Gemini Decision 2 延迟下限</text><rect x="300" y="196" width="395" height="34" rx="4" fill="#1c3454"/><text class="v" x="707" y="222">120 毫秒</text><text class="l" x="56" y="296">Nemotron 本地中位延迟</text><rect x="300" y="272" width="59" height="34" rx="4" fill="#b23428"/><text class="v" x="371" y="298">18 毫秒</text><text class="s" x="56" y="374">单位毫秒；决策指数 Google 79 分，Nemotron 66 分，口径不同。</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Bennu 样品检出的磷酸链长">
+<rect width="960" height="540" fill="#f3eee2"/>
+<style>text{font-family:'Noto Sans CJK SC','PingFang SC',sans-serif;fill:#1c3454} .t{font-size:30px;font-weight:700} .l{font-size:21px} .s{font-size:17px;fill:#5a6a7d} .v{font-size:26px;font-weight:700}</style>
+<text class="t" x="56" y="64">Bennu 样品检出的磷酸链长</text><text class="l" x="56" y="144">离子色谱检出</text><rect x="300" y="120" width="280" height="34" rx="4" fill="#1c3454"/><text class="v" x="592" y="146">4 个单元</text><text class="l" x="56" y="220">高分辨质谱最长</text><rect x="300" y="196" width="490" height="34" rx="4" fill="#b23428"/><text class="v" x="802" y="222">7 个单元</text><text class="s" x="56" y="298">单位为磷酸单元数；ATP 本身未检出，检出的是三磷酸核心链段。</text>
+</svg>

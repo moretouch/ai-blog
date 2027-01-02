@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="DeepSeek 缓存">
+<rect width="960" height="540" fill="#f3eee2"/>
+<style>text{font-family:'Noto Sans CJK SC','PingFang SC',sans-serif;fill:#1c3454} .t{font-size:30px;font-weight:700} .l{font-size:21px} .s{font-size:17px;fill:#5a6a7d} .v{font-size:26px;font-weight:700}</style>
+<text class="t" x="56" y="64">DeepSeek 推理缓存（公司自报）</text>
+<text class="l" x="56" y="150">日均服务 token</text><text class="v" x="360" y="150">超过 100 万亿</text>
+<text class="l" x="56" y="230">推理缓存</text><text class="v" x="360" y="230">100 PiB</text>
+<text class="l" x="56" y="310">集群数据</text><text class="v" x="360" y="310">约 1 EiB</text>
+<text class="l" x="56" y="390">V4-Pro 一周平均缓存命中率</text><rect x="56" y="412" width="782" height="30" rx="4" fill="#1c3454"/><rect x="838" y="412" width="19" height="30" rx="4" fill="#b23428"/><text class="v" x="700" y="390">97.6%</text>
+<text class="s" x="56" y="492">数字未经独立复现。</text>
+</svg>

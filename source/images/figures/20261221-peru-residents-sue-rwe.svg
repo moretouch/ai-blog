@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="RWE 份额换算">
+<rect width="960" height="540" fill="#f3eee2"/>
+<style>text{font-family:'Noto Sans CJK SC','PingFang SC',sans-serif;fill:#1c3454} .t{font-size:30px;font-weight:700} .l{font-size:21px} .s{font-size:17px;fill:#5a6a7d} .v{font-size:26px;font-weight:700}</style>
+<text class="t" x="56" y="64">0.24% 份额换算成工程出资</text>
+<text class="l" x="56" y="150">工程造价 1 亿欧元</text><rect x="360" y="122" width="400" height="36" rx="4" fill="#1c3454"/><text class="v" x="772" y="150">24 万欧元</text>
+<text class="l" x="56" y="240">工程造价 1,000 万欧元</text><rect x="360" y="212" width="40" height="36" rx="4" fill="#b23428"/><text class="v" x="412" y="240">2.4 万欧元</text>
+<text class="s" x="56" y="340">份额约 0.24% 为 Germanwatch 估算，起算年份 1965 年。</text>
+<text class="s" x="56" y="378">金额为按比例折算的示意，工程实际造价未定。</text>
+</svg>
