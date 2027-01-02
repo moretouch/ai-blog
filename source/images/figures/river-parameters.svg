@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 410" role="img" aria-label="River-1-Base 参数构成与激活量"><rect width="800" height="410" rx="18" fill="#f7f2e7"/><style>text{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;fill:#17263b}.mut{fill:#5c6a7a}.small{font-size:15px}.lab{font-size:17px;font-weight:600}.big{font-size:34px;font-weight:700}</style>
+<text x="48" y="54" class="lab">River-1-Base 的参数构成</text>
+<text x="48" y="82" class="small mut">总参数 2,660B · 每 token 激活 52.8B · 稀疏比约 50.4 倍</text>
+<rect x="48" y="130" width="635.6" height="52" rx="8" fill="#1f6f6b"/>
+<rect x="683.6" y="130" width="62.2" height="52" fill="#c8452c"/>
+<rect x="745.8" y="130" width="6.2" height="52" rx="4" fill="#5c6a7a"/>
+<text x="64" y="163" font-size="17" font-weight="600" fill="#fffdf6">路由专家 2,401.53B</text>
+<text x="715" y="210" text-anchor="middle" class="small">Engram 表</text>
+<text x="715" y="232" text-anchor="middle" class="small mut">235B · 放主机内存</text>
+<text x="48" y="282" class="lab">每 token 激活</text>
+<rect x="48" y="300" width="704" height="26" rx="6" fill="#e7dfca"/>
+<rect x="48" y="300" width="14.0" height="26" rx="6" fill="#c8452c"/>
+<text x="74" y="319" class="small">52.8B（约占总参数 2%）</text>
+<text x="400" y="372" text-anchor="middle" class="small mut">前 20 层另有 25.5% 的单元休眠，整体休眠率 8.8%（公司自报）</text></svg>

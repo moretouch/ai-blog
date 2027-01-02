@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-label="超导转变温度与参照温度对比"><rect width="800" height="430" rx="18" fill="#f7f2e7"/><style>text{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;fill:#17263b}.mut{fill:#5c6a7a}.small{font-size:15px}.lab{font-size:17px;font-weight:600}.big{font-size:34px;font-weight:700}</style>
+<text x="48" y="54" class="lab">转变温度放在什么位置</text>
+<text x="48" y="82" class="small mut">单位：开尔文 · 190 K 约为零下 83 摄氏度</text>
+<line x1="48" y1="340" x2="752" y2="340" stroke="#ddd3bd" stroke-width="2"/>
+<rect x="110" y="259" width="110" height="81" rx="8" fill="#5c6a7a"/><text x="165" y="241" text-anchor="middle" class="big">77 K</text><text x="165" y="368" text-anchor="middle" class="lab">液氮沸点</text>
+<rect x="275" y="226" width="110" height="114" rx="8" fill="#1f6f6b"/><text x="330" y="208" text-anchor="middle" class="big">109 K</text><text x="330" y="368" text-anchor="middle" class="lab">Bi-2223 常压</text>
+<rect x="440" y="141" width="110" height="199" rx="8" fill="#c8452c"/><text x="495" y="123" text-anchor="middle" class="big">190 K</text><text x="495" y="368" text-anchor="middle" class="lab">Bi-2223 · 60 GPa</text>
+<rect x="605" y="136" width="110" height="204" rx="8" fill="#b87333"/><text x="660" y="118" text-anchor="middle" class="big">194.7 K</text><text x="660" y="368" text-anchor="middle" class="lab">干冰升华</text>
+<text x="400" y="406" text-anchor="middle" class="small mut">190 K 只在 60 吉帕、微米样品中测得，常压下能否实现还没有演示</text></svg>

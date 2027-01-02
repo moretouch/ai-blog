@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-label="各产品向 Sift 发送数据的时间范围"><rect width="800" height="430" rx="18" fill="#f7f2e7"/><style>text{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;fill:#17263b}.mut{fill:#5c6a7a}.small{font-size:15px}.lab{font-size:17px;font-weight:600}.big{font-size:34px;font-weight:700}</style>
+<text x="48" y="54" class="lab">标题发往 Sift 的时间范围</text>
+<text x="48" y="82" class="small mut">按 Anthropic 2026 年 12 月 31 日公告 · 覆盖所有套餐</text>
+<line x1="250" y1="110" x2="250" y2="360" stroke="#ddd3bd" stroke-width="1"/><text x="250" y="384" text-anchor="middle" class="small mut">2024-06</text>
+<line x1="367" y1="110" x2="367" y2="360" stroke="#ddd3bd" stroke-width="1"/><text x="367" y="384" text-anchor="middle" class="small mut">2025-01</text>
+<line x1="468" y1="110" x2="468" y2="360" stroke="#ddd3bd" stroke-width="1"/><text x="468" y="384" text-anchor="middle" class="small mut">2025-07</text>
+<line x1="568" y1="110" x2="568" y2="360" stroke="#ddd3bd" stroke-width="1"/><text x="568" y="384" text-anchor="middle" class="small mut">2026-01</text>
+<line x1="668" y1="110" x2="668" y2="360" stroke="#ddd3bd" stroke-width="1"/><text x="668" y="384" text-anchor="middle" class="small mut">2026-07</text>
+<line x1="752" y1="110" x2="752" y2="360" stroke="#ddd3bd" stroke-width="1"/><text x="752" y="384" text-anchor="middle" class="small mut">2026-12</text>
+<text x="48" y="142" class="small">网页版 / 桌面版</text><rect x="250" y="122" width="502" height="26" rx="6" fill="#c8452c"/><text x="740" y="141" text-anchor="end" font-size="15" fill="#fffdf6">2024-06 → 2026-12</text>
+<text x="48" y="190" class="small">Claude Code 网页版</text><rect x="568" y="170" width="67" height="26" rx="6" fill="#1f6f6b"/><text x="643" y="189" class="small mut">2026-01 → 2026-05</text>
+<text x="48" y="238" class="small">桌面版 Claude Code</text><rect x="568" y="218" width="184" height="26" rx="6" fill="#1f6f6b"/><text x="740" y="237" text-anchor="end" font-size="15" fill="#fffdf6">2026-01 → 2026-12</text>
+<text x="48" y="286" class="small">Claude Duet</text><rect x="702" y="266" width="50" height="26" rx="6" fill="#1f6f6b"/><text x="740" y="285" text-anchor="end" font-size="15" fill="#fffdf6">2026-09 → 2026-12</text>
+<text x="48" y="334" class="small">手机端位置（给了权限时）</text><rect x="501" y="314" width="167" height="26" rx="6" fill="#1f6f6b"/><text x="676" y="333" class="small mut">2025-09 → 2026-07</text>
+<text x="400" y="416" text-anchor="middle" class="small mut">完整对话、API 流量与政府版不在范围内（公告说法）</text></svg>

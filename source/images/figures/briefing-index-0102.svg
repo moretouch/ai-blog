@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" role="img" aria-label="今日八则动态索引"><rect width="800" height="380" rx="18" fill="#f7f2e7"/><style>text{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;fill:#17263b}.mut{fill:#5c6a7a}.small{font-size:15px}.lab{font-size:17px;font-weight:600}.big{font-size:34px;font-weight:700}</style>
+<text x="48" y="54" class="lab">今天的八则动态</text>
+<rect x="48" y="86" width="162" height="104" rx="12" fill="#fffdf6" stroke="#ddd3bd"/><circle cx="76" cy="118" r="7" fill="#c8452c"/><text x="94" y="124" class="lab">模型</text><text x="66" y="162" class="small">Arcee 循环层</text>
+<rect x="226" y="86" width="162" height="104" rx="12" fill="#fffdf6" stroke="#ddd3bd"/><circle cx="254" cy="118" r="7" fill="#1f6f6b"/><text x="272" y="124" class="lab">价格</text><text x="244" y="162" class="small">Gemini Flash 涨价</text>
+<rect x="404" y="86" width="162" height="104" rx="12" fill="#fffdf6" stroke="#ddd3bd"/><circle cx="432" cy="118" r="7" fill="#c8452c"/><text x="450" y="124" class="lab">语音</text><text x="422" y="162" class="small">Hermes 改本地</text>
+<rect x="582" y="86" width="162" height="104" rx="12" fill="#fffdf6" stroke="#ddd3bd"/><circle cx="610" cy="118" r="7" fill="#1f6f6b"/><text x="628" y="124" class="lab">安全</text><text x="600" y="162" class="small">Nuclei 模板窃密</text>
+<rect x="48" y="214" width="162" height="104" rx="12" fill="#fffdf6" stroke="#ddd3bd"/><circle cx="76" cy="246" r="7" fill="#c8452c"/><text x="94" y="252" class="lab">出口</text><text x="66" y="290" class="small">韩国过万亿</text>
+<rect x="226" y="214" width="162" height="104" rx="12" fill="#fffdf6" stroke="#ddd3bd"/><circle cx="254" cy="246" r="7" fill="#1f6f6b"/><text x="272" y="252" class="lab">工厂</text><text x="244" y="290" class="small">欧盟五份投标</text>
+<rect x="404" y="214" width="162" height="104" rx="12" fill="#fffdf6" stroke="#ddd3bd"/><circle cx="432" cy="246" r="7" fill="#c8452c"/><text x="450" y="252" class="lab">客服</text><text x="422" y="290" class="small">加州转人工</text>
+<rect x="582" y="214" width="162" height="104" rx="12" fill="#fffdf6" stroke="#ddd3bd"/><circle cx="610" cy="246" r="7" fill="#1f6f6b"/><text x="628" y="252" class="lab">恒星</text><text x="600" y="290" class="small">S301 测速</text>
+<text x="400" y="356" text-anchor="middle" class="small mut">一半和 AI 有关，一半是贸易、政策与天文</text></svg>
