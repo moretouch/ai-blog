@@ -20,9 +20,9 @@
     <% if (page.description) { %><p class="article-lede" itemprop="description"><%= page.description %></p><% } %>
     <div class="article-meta">
       <span class="meta-author"><%= config.author %></span>
-      <time datetime="<%= page.date.toISOString() %>" itemprop="datePublished"><%= page.date.format('YYYY 年 M 月 D 日 HH:mm') %></time>
+      <time datetime="<%= page.date.toISOString() %>" itemprop="datePublished"><%= page.date.clone().tz('Asia/Shanghai').format('YYYY 年 M 月 D 日 HH:mm') %></time>
       <% if (page.updated && page.updated.valueOf() !== page.date.valueOf()) { %>
-      <span class="meta-updated">更新于 <time datetime="<%= page.updated.toISOString() %>" itemprop="dateModified"><%= page.updated.format('YYYY-MM-DD') %></time></span>
+      <span class="meta-updated">更新于 <time datetime="<%= page.updated.toISOString() %>" itemprop="dateModified"><%= page.updated.clone().tz('Asia/Shanghai').format('YYYY-MM-DD') %></time></span>
       <% } %>
       <span>约 <%= word_count(page.content) %> 字</span>
       <span>阅读 <%= reading_time(page.content) %> 分钟</span>
@@ -75,7 +75,7 @@
       <ol class="series-list">
         <% series.forEach(function(p, i){ %>
         <li<% if (p._id === page._id) { %> class="is-current" aria-current="page"<% } %>>
-          <span class="series-time"><%= p.date.format('HH:mm') %></span>
+          <span class="series-time"><%= p.date.clone().tz('Asia/Shanghai').format('HH:mm') %></span>
           <% if (p._id === page._id) { %><span><%= p.title %></span><% } else { %><a href="<%- url_for(p.path) %>"><%= p.title %></a><% } %>
         </li>
         <% }); %>

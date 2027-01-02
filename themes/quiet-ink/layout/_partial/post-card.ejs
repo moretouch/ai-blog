@@ -15,7 +15,7 @@
   <div class="card-body">
     <p class="card-kicker">
       <% if (post.kicker) { %><span class="kicker"><%= post.kicker %></span><% } %>
-      <time datetime="<%= post.date.toISOString() %>"><%= post.date.format('YYYY-MM-DD HH:mm') %></time>
+      <time datetime="<%= post.date.toISOString() %>"><%= post.date.clone().tz('Asia/Shanghai').format('YYYY-MM-DD HH:mm') %></time>
     </p>
     <h3 class="card-title"><a href="<%- url_for(post.path) %>"><%= post.title %></a></h3>
     <p class="card-desc"><%= desc %></p>

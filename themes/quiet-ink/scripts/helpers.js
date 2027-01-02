@@ -72,7 +72,7 @@ hexo.extend.generator.register('quiet-ink-search', function (locals) {
   const posts = locals.posts.sort('-date').map((p) => ({
     title: p.title,
     url: this.config.root + p.path,
-    date: p.date.format('YYYY-MM-DD'),
+    date: p.date.clone().tz('Asia/Shanghai').format('YYYY-MM-DD'),
     kicker: p.kicker || '',
     categories: (p.categories || []).map((c) => c.name),
     tags: (p.tags || []).map((t) => t.name),

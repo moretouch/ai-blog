@@ -19,7 +19,7 @@
       <span><strong><%= site.tags.length %></strong> 个标签</span>
       <% if (latest) { %>
       <span class="meta-dot" aria-hidden="true">·</span>
-      <span>最近更新 <time datetime="<%= latest.date.toISOString() %>"><%= latest.date.format('YYYY-MM-DD') %></time></span>
+      <span>最近更新 <time datetime="<%= latest.date.toISOString() %>"><%= latest.date.clone().tz('Asia/Shanghai').format('YYYY-MM-DD') %></time></span>
       <% } %>
     </p>
   </div>

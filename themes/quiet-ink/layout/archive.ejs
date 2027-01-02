@@ -14,12 +14,12 @@
   </header>
 
   <div class="archive-list">
-    <% page.posts.forEach(function(post){ var y = post.date.format('YYYY'); %>
+    <% page.posts.forEach(function(post){ var y = post.date.clone().tz('Asia/Shanghai').format('YYYY'); %>
     <% if (y !== lastYear) { lastYear = y; %>
     <h2 class="archive-year"><%= y %></h2>
     <% } %>
     <article class="archive-item reveal">
-      <time datetime="<%= post.date.toISOString() %>"><%= post.date.format('MM-DD HH:mm') %></time>
+      <time datetime="<%= post.date.toISOString() %>"><%= post.date.clone().tz('Asia/Shanghai').format('MM-DD HH:mm') %></time>
       <div class="archive-main">
         <h3><a href="<%- url_for(post.path) %>"><%= post.title %></a></h3>
         <p><%= post.description || plain_text(post.content).slice(0, 90) %></p>
