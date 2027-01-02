@@ -7,7 +7,7 @@ series: "2026 年 12 月 12 日热点分析"
 description: "美国杰斐逊实验室的铌锡涂层谐振腔把连续电子束加速到 7.1 MeV，是该技术此前纪录的 35 倍以上。腔体在 4.3K 运行，纯铌方案需要约 2K，能效约三倍。成果 12 月 10 日发表于《物理评论快报》。"
 cover: /images/covers/20261212-niobium-tin-accelerator-4k.webp
 cover_alt: "墨蓝同心圆环层层向外，中心有一条朱红色的束线穿过"
-cover_caption: "封面插图：代码绘制。束线穿过一圈圈腔体，每圈推它一把。"
+cover_caption: "封面插图：束线穿过一圈圈腔体，每圈推它一把。"
 categories:
   - 科学与工程
 tags:

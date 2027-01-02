@@ -7,7 +7,7 @@ series: "2026 年 12 月 12 日热点分析"
 description: "Ledger 在 12 月 11 日确认旧版比特币应用的签名随机数生成存在缺陷。同一 bc1p 地址签得越多，攻击者越能从链上历史签名反推私钥。22 个地址被清空约 1.1 BTC，潜在暴露上限约 1211 BTC。"
 cover: /images/covers/20261212-ledger-taproot-nonce-leak.webp
 cover_alt: "纸面上许多墨蓝小点沿一条弧线排列，弧线末端有一点朱红脱离轨道"
-cover_caption: "封面插图：代码绘制。每多一个签名样本，弧线就多暴露一段。"
+cover_caption: "封面插图：每多一个签名样本，弧线就多暴露一段。"
 categories:
   - 安全与治理
 tags:

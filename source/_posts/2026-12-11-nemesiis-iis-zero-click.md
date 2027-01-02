@@ -7,7 +7,7 @@ series: "2026 年 12 月 11 日热点分析"
 description: "Searchlight Cyber 借助 AI 审查发现 IIS 经典 ASP.NET 的远程代码注入漏洞，12 月 2 日报告微软，12 月 8 日补丁发布，次日 CISA 就把它列入已知被利用目录。Huntress 统计到 3004 台服务器被针对。"
 cover: /images/covers/20261211-nemesiis-iis-zero-click.webp
 cover_alt: "墨蓝网格上裂开一道朱红色的缝，细线从裂口向外扩散"
-cover_caption: "封面插图：代码绘制。一道裂口出现在看似整齐的网格里，扩散的速度比修补快。"
+cover_caption: "封面插图：一道裂口出现在看似整齐的网格里，扩散的速度比修补快。"
 categories:
   - 安全与治理
 tags:

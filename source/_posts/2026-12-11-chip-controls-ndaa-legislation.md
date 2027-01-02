@@ -7,7 +7,7 @@ series: "2026 年 12 月 11 日热点分析"
 description: "美国国会公布的 2027 财年国防授权法案审议文本纳入五项涉华法案，管制范围扩到设备维修、远程算力租赁和芯片定位。中国商务部警告必将反制。英伟达的 10-Q 显示 H200 对华出货已在 11 月停止。"
 cover: /images/covers/20261211-chip-controls-ndaa-legislation.webp
 cover_alt: "纸面上竖起几道墨蓝色的墙，墙与墙之间的通道越来越窄，一点朱红停在通道外"
-cover_caption: "封面插图：代码绘制。通道逐段收窄，最后一段已经合上。"
+cover_caption: "封面插图：通道逐段收窄，最后一段已经合上。"
 categories:
   - 政策与监管
 tags:

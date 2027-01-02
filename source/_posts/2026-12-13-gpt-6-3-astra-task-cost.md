@@ -7,7 +7,7 @@ series: "2026 年 12 月 13 日热点分析"
 description: "GPT-6.3 Astra 在 12 月 11 日发布，API 价格与上一代相同。Terminal-Bench 4.1 上 67.3% 的成绩每任务花 4.40 美元，约为 Claude Fable 5.2 的十分之一。持久模式可让单个请求独立工作数小时到超过一天。"
 cover: /images/covers/20261213-gpt-6-3-astra-task-cost.webp
 cover_alt: "纸面上一条墨蓝长线绕了几圈后继续向前，朱红小点标在绕圈的中心"
-cover_caption: "封面插图：代码绘制。任务跑得越久，绕的圈越多，账要按整件事算。"
+cover_caption: "封面插图：任务跑得越久，绕的圈越多，账要按整件事算。"
 categories:
   - 模型与开源
 tags:

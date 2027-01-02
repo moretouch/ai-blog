@@ -7,7 +7,7 @@ series: "2026 年 12 月 11 日热点分析"
 description: "AlphaFold Kinome 在 12 月 10 日发布，预测哪种激酶负责哪个磷酸化位点。人类及五种模式生物共逾 1.5 亿条预测免费开放，每条带配对概率和五档可信度。论文还是预印本，未经同行评审。"
 cover: /images/covers/20261211-alphafold-kinome-kinase-map.webp
 cover_alt: "纸面上散布着许多墨蓝节点，细线把节点连成网络，少数节点是朱红色"
-cover_caption: "封面插图：代码绘制。节点很多，真正连通的路径只有一部分。"
+cover_caption: "封面插图：节点很多，真正连通的路径只有一部分。"
 categories:
   - AI for Science
 tags:

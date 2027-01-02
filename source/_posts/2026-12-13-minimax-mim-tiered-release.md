@@ -7,7 +7,7 @@ series: "2026 年 12 月 13 日热点分析"
 description: "MiniMax 在 12 月 11 日宣布分级发布：公开版 M4 限制部分前沿能力，内部模型 MIM 保留最前沿能力，向受信任机构、企业和研究人员小范围内测。公司把密码学研究列为触发原因。"
 cover: /images/covers/20261213-minimax-mim-tiered-release.webp
 cover_alt: "纸面上两圈墨蓝圆环一内一外，内圈中心有一点朱红，外圈留着缺口"
-cover_caption: "封面插图：代码绘制。最强的能力在内圈，进内圈要先过名单。"
+cover_caption: "封面插图：最强的能力在内圈，进内圈要先过名单。"
 categories:
   - 模型与开源
 tags:

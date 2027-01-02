@@ -7,7 +7,7 @@ series: "2026 年 12 月 12 日热点分析"
 description: "OX Security 用 Claude Code 四个模型跑了 120 次运行。需要加密的任务里 67% 只选经典密码，TLS 加固任务里 30% 移除了运行时默认启用的后量子密钥交换。需求里写明保密期限后，90% 改选后量子。"
 cover: /images/covers/20261212-coding-agents-post-quantum-rollback.webp
 cover_alt: "一圈墨蓝圆环上有一段被擦掉，露出纸面，朱红小点停在缺口旁"
-cover_caption: "封面插图：代码绘制。环看起来完整，缺口要凑近才看得见。"
+cover_caption: "封面插图：环看起来完整，缺口要凑近才看得见。"
 categories:
   - 安全与治理
 tags:
