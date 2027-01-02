@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Xiaomi-Robotics-2 的关键数字"><rect width="800" height="450" rx="18" fill="#f7f2e7"/><style>text{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;fill:#17263b}.mut{fill:#5c6a7a}.small{font-size:15px}.lab{font-size:17px;font-weight:600}</style>
+<text x="48" y="54" class="lab">Xiaomi-Robotics-2 的关键数字</text>
+<text x="48" y="82" class="small mut">厂商测量 · 权重尚未放出</text>
+<text x="48" y="150" class="small">连续作业</text><rect x="218" y="130" width="68" height="26" rx="6" fill="#31517a"/><text x="298" y="150" class="small">20 小时 · 3,294 个料箱</text>
+<text x="48" y="208" class="small">平均成功率</text><rect x="218" y="188" width="235" height="26" rx="6" fill="#31517a"/><text x="465" y="208" class="small">69.2%</text>
+<text x="48" y="266" class="small">已见原子任务</text><rect x="218" y="246" width="300" height="26" rx="6" fill="#31517a"/><text x="530" y="266" class="small">88.3%</text>
+<text x="48" y="324" class="small">已见复合任务</text><rect x="218" y="304" width="245" height="26" rx="6" fill="#31517a"/><text x="475" y="324" class="small">72.1%</text>
+<text x="48" y="382" class="small">未见复合任务</text><rect x="218" y="362" width="152" height="26" rx="6" fill="#c8452c"/><text x="382" y="382" class="small">44.8%</text></svg>

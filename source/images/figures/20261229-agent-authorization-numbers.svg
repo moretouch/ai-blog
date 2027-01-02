@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="把授权搬出模型后的数字"><rect width="800" height="450" rx="18" fill="#f7f2e7"/><style>text{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;fill:#17263b}.mut{fill:#5c6a7a}.small{font-size:15px}.lab{font-size:17px;font-weight:600}</style>
+<text x="48" y="54" class="lab">把授权搬出模型后的数字</text>
+<text x="48" y="82" class="small mut">两篇预印本自报 · 未经同行评审</text>
+<text x="48" y="150" class="small">注入成功率</text><rect x="218" y="130" width="6" height="26" rx="6" fill="#31517a"/><text x="236" y="150" class="small">接近零</text>
+<text x="48" y="208" class="small">效用损失</text><rect x="218" y="188" width="6" height="26" rx="6" fill="#31517a"/><text x="236" y="208" class="small">&lt;1 个百分点</text>
+<text x="48" y="266" class="small">回合耗时</text><rect x="218" y="246" width="29" height="26" rx="6" fill="#31517a"/><text x="259" y="266" class="small">×5.6</text>
+<text x="48" y="324" class="small">上下文膨胀</text><rect x="218" y="304" width="74" height="26" rx="6" fill="#31517a"/><text x="304" y="324" class="small">约 +14%</text>
+<text x="48" y="382" class="small">默认摄入合规差</text><rect x="218" y="362" width="300" height="26" rx="6" fill="#c8452c"/><text x="530" y="382" class="small">低 37–57 个百分点</text></svg>

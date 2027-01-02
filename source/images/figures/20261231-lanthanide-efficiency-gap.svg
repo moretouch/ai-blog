@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" role="img" aria-label="98% 与 0.6% 测的不是一回事"><rect width="800" height="280" rx="18" fill="#f7f2e7"/><style>text{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;fill:#17263b}.mut{fill:#5c6a7a}.small{font-size:15px}.lab{font-size:17px;font-weight:600}</style>
+<text x="48" y="54" class="lab">98% 与 0.6% 测的不是一回事</text>
+<text x="48" y="82" class="small mut">剑桥团队 · 工作电压约 5 伏 · 第二近红外发光</text>
+<text x="48" y="150" class="small">三重态传递效率</text><rect x="218" y="130" width="420" height="26" rx="6" fill="#31517a"/><text x="650" y="150" class="small">&gt;98%</text>
+<text x="48" y="208" class="small">外量子效率</text><rect x="218" y="188" width="6" height="26" rx="6" fill="#31517a"/><text x="236" y="208" class="small">0.6% 以上</text></svg>

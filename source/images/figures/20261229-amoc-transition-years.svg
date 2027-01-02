@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" role="img" aria-label="同一批事件，两种计时"><rect width="800" height="380" rx="18" fill="#f7f2e7"/><style>text{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;fill:#17263b}.mut{fill:#5c6a7a}.small{font-size:15px}.lab{font-size:17px;font-weight:600}</style>
+<text x="48" y="54" class="lab">同一批事件，两种计时</text>
+<text x="48" y="82" class="small mut">最近八次 Dansgaard-Oeschger 事件</text>
+<text x="48" y="150" class="small">格陵兰冰芯</text><rect x="218" y="130" width="66" height="26" rx="6" fill="#31517a"/><text x="296" y="150" class="small">&lt;70 年</text>
+<text x="48" y="208" class="small">石笋最快</text><rect x="218" y="188" width="95" height="26" rx="6" fill="#31517a"/><text x="325" y="208" class="small">约 100 年</text>
+<text x="48" y="266" class="small">石笋平均</text><rect x="218" y="246" width="171" height="26" rx="6" fill="#31517a"/><text x="401" y="266" class="small">约 180 年</text>
+<text x="48" y="324" class="small">石笋最慢</text><rect x="218" y="304" width="380" height="26" rx="6" fill="#c8452c"/><text x="610" y="324" class="small">约 400 年</text></svg>

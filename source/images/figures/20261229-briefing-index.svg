@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" role="img" aria-label="12 月 29 日八则动态"><rect width="800" height="380" rx="18" fill="#f7f2e7"/><style>text{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;fill:#17263b}.mut{fill:#5c6a7a}.small{font-size:15px}.lab{font-size:17px;font-weight:600}</style>
+<text x="48" y="54" class="lab">12 月 29 日八则动态</text>
+<text x="48" y="82" class="small mut">一半和 AI 有关，一半是航天、出版、政治与生物学</text>
+<rect x="48" y="130" width="162" height="96" rx="12" fill="#fffdf6" stroke="#d8cfb8"/><circle cx="76" cy="160" r="9" fill="#31517a"/><text x="96" y="167" class="lab">数据中心</text><text x="66" y="202" class="small mut">Nscale 停工</text>
+<rect x="226" y="130" width="162" height="96" rx="12" fill="#fffdf6" stroke="#d8cfb8"/><circle cx="254" cy="160" r="9" fill="#31517a"/><text x="274" y="167" class="lab">具身模型</text><text x="244" y="202" class="small mut">DM1.0-Flash</text>
+<rect x="404" y="130" width="162" height="96" rx="12" fill="#fffdf6" stroke="#d8cfb8"/><circle cx="432" cy="160" r="9" fill="#31517a"/><text x="452" y="167" class="lab">许可证</text><text x="422" y="202" class="small mut">1.7 万仓库</text>
+<rect x="582" y="130" width="162" height="96" rx="12" fill="#fffdf6" stroke="#d8cfb8"/><circle cx="610" cy="160" r="9" fill="#31517a"/><text x="630" y="167" class="lab">API</text><text x="600" y="202" class="small mut">Kimi 缓存价 2%</text>
+<rect x="48" y="248" width="162" height="96" rx="12" fill="#fffdf6" stroke="#d8cfb8"/><circle cx="76" cy="278" r="9" fill="#31517a"/><text x="96" y="285" class="lab">火箭</text><text x="66" y="320" class="small mut">Artemis III</text>
+<rect x="226" y="248" width="162" height="96" rx="12" fill="#fffdf6" stroke="#d8cfb8"/><circle cx="254" cy="278" r="9" fill="#31517a"/><text x="274" y="285" class="lab">出版</text><text x="244" y="320" class="small mut">施普林格·自然</text>
+<rect x="404" y="248" width="162" height="96" rx="12" fill="#fffdf6" stroke="#d8cfb8"/><circle cx="432" cy="278" r="9" fill="#31517a"/><text x="452" y="285" class="lab">选举</text><text x="422" y="320" class="small mut">塞尔维亚</text>
+<rect x="582" y="248" width="162" height="96" rx="12" fill="#fffdf6" stroke="#d8cfb8"/><circle cx="610" cy="278" r="9" fill="#c8452c"/><text x="630" y="285" class="lab">物种</text><text x="600" y="320" class="small mut">DNA 条形码</text></svg>
